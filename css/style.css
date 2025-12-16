@@ -119,7 +119,7 @@
 
     .navbar-dark .navbar-collapse {
         margin-top: 15px;
-        border-top: 1px solid rgba(255, 255, 255, .1)
+        border-top: none;
     }
 
     .navbar-dark .navbar-nav .nav-link,
@@ -422,7 +422,7 @@
     align-items: center;
     justify-content: center;
     color: var(--light);
-    border: 1px solid #FFFFFF;
+    border: 1px solid transparent;
     border-radius: 35px;
     transition: .3s;
 }
@@ -459,7 +459,7 @@
 .footer .copyright {
     padding: 25px 0;
     font-size: 15px;
-    border-top: 1px solid rgba(256, 256, 256, .1);
+    border-top: none;
 }
 
 .footer .copyright a {
@@ -469,7 +469,7 @@
 .footer .footer-menu a {
     margin-right: 15px;
     padding-right: 15px;
-    border-right: 1px solid rgba(255, 255, 255, .1);
+    border-right: none;
 }
 
 .footer .footer-menu a:last-child {
